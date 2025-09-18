@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow p-4 sticky top-0">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">MyPortfolio</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#about" class="hover:text-blue-600">About</a></li>
+        <li><a href="#services" class="hover:text-blue-600">Services</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="text-center py-20 bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+    <h2 class="text-4xl font-bold mb-4">Hello, I'm Dongdong 👋</h2>
+    <p class="text-lg mb-6">A passionate web creator building modern and responsive websites.</p>
+    <a href="#contact" class="bg-white text-blue-600 font-semibold px-6 py-3 rounded shadow hover:bg-gray-100">Hire Me</a>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="max-w-4xl mx-auto py-16 px-6">
+    <h3 class="text-2xl font-bold mb-4">About Me</h3>
+    <p class="text-gray-700 leading-relaxed">I am a web developer who loves creating simple, elegant, and user-friendly websites. I specialize in frontend development using HTML, CSS, JavaScript, and React. I also enjoy working with backend tools when needed.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="bg-white py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-2xl font-bold mb-8 text-center">My Services</h3>
+      <div class="grid gap-8 md:grid-cols-3">
+        <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg">
+          <h4 class="font-semibold text-xl mb-2">🌐 Web Development</h4>
+          <p>I create responsive and modern websites tailored to your needs.</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg">
+          <h4 class="font-semibold text-xl mb-2">🎨 UI/UX Design</h4>
+          <p>Designing clean and user-friendly interfaces for great user experience.</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg">
+          <h4 class="font-semibold text-xl mb-2">⚙️ Website Maintenance</h4>
+          <p>Keeping your website updated, secure, and running smoothly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-4xl mx-auto py-16 px-6">
+    <h3 class="text-2xl font-bold mb-6">Contact Me</h3>
+    <form class="space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border p-3 rounded">
+      <input type="email" placeholder="Your Email" class="w-full border p-3 rounded">
+      <textarea placeholder="Your Message" rows="4" class="w-full border p-3 rounded"></textarea>
+      <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-4">
+    <p>&copy; 2025 MyPortfolio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
